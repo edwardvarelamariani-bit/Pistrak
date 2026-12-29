@@ -177,6 +177,6 @@ timeline
 
 ## ▸ Sobre el proyecto
 
-Proyecto personal de **Edward "Eddie" Varela**. La dirección del producto, las decisiones y las pruebas son suyas; el código se ha desarrollado con ayuda de asistentes de IA.
+Proyecto personal de **Edward Varela**. La dirección del producto, las decisiones y las pruebas son suyas; el código se ha desarrollado con ayuda de asistentes de IA.
 
 > Este repositorio presenta el proyecto y **no incluye el código fuente**.
