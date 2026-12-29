@@ -134,7 +134,7 @@ Chromium no reproduce `.avi`, `.wmv`, `.flv`, `.mpg` ni `.ts`. Si falla, la app 
 |:---:|:---:|
 | ![Efectos](img/efectos.png) | ![Más efectos](img/efectos2.png) |
 | **Karaoke** | **Editor de tags** |
-| ![Karaoke](img/karaoke.png) | ![Editor de tags](img/tags.png) |
+| ![Karaoke](img/Karaoke.png) | ![Editor de tags](img/tags.png) |
 
 <p align="center"><b>Directorio de radio</b><br><img src="img/radio.png" alt="Directorio de radio" width="80%"></p>
 
