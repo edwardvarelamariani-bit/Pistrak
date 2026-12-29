@@ -180,3 +180,7 @@ timeline
 Proyecto personal de **Edward Varela**. La dirección del producto, las decisiones y las pruebas son suyas; el código se ha desarrollado con ayuda de asistentes de IA.
 
 > Este repositorio presenta el proyecto y **no incluye el código fuente**.
+
+## ▸ Contacto
+
+¿Te interesa o quieres probarlo? Escríbeme por [LinkedIn](https://www.linkedin.com/in/edward-varela-95a7872a6/).
