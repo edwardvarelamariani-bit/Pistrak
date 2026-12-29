@@ -20,7 +20,7 @@
 
 ![Pantalla principal](img/principal.png)
 
-## ▸ Qué es y por qué es difícil
+## ▸ Qué es
 
 A primera vista es un reproductor de música. Por dentro son **varios programas a la vez** que tienen que convivir sin pisarse en una sola ventana:
 
